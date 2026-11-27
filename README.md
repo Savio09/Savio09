@@ -1,4 +1,4 @@
-Hi, I'm Fortune. I'm a final-year Computer Science student at Minerva University in San Francisco, graduating in May 2027, and a founding engineer at [Traverse](https://traverse-hq.com), a travel experience platform for groups. This past summer I interned on the SRE team at Intuit.
+Hi, I'm Fortune. I'm a final-year Computer Science student at Minerva University in San Francisco, graduating in May 2027, and a founding engineer at [Traverse](https://traverse-hq.com), a travel experience platform for groups. This past summer I interned on the SRE team at Intuit where I created built in support for EWOK to dial traffic on IKS AIR Assets.
 
 Lately I've been working on agentic systems and the infrastructure underneath them. That includes [GitTok](https://gittok-livid.vercel.app), which turns a GitHub repo into a narrated slideshow, and a lot of Go and Kubernetes to understand how production systems actually run. I'm also learning how browsers work and I'm building my own browser.
 
